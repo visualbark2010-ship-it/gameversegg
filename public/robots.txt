@@ -1,0 +1,11 @@
+# robots.txt for GameVerse
+# https://gameverse.gg
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://gameverse.gg/sitemap.xml
+
+# Disallow admin/private paths (none currently)
+# Disallow: /admin/
